@@ -5,5 +5,7 @@ If one title or paragraph does not require translation, copy it anyway as if it 
 Focus on content translation, keep the original marks and symbols.
 
 Apply a naming convention within the team for commit messages, for example:
+
 For translations: trans(xxx.jade): line xxx
+
 For reviews: review(xxx.jade): line xxx 
