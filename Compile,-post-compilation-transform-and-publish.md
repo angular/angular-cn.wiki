@@ -1,11 +1,16 @@
 ## Prepare Environment
 
-1. Install NodeJS, both version 5.x or 6.x are suitable. However with version 6.x, there will be some extra warning messages, ignore them.
-1. Install “gulp” and “harp” globally: “npm install -g gulp harp”
-1. Clone “angular/angular” to an adjacent folder next to your angular.io translation working directory. Make sure that you have two folders next to each other on the same level. 
-1. Keep the “angular/angular” in sync, they will be required to generate API documents and Angular Cheat Sheet. 
-Translate and preview
-1. In terminal or console, go to your working directory and install all dependencies: “npm install”
+Install NodeJS, both version 5.x or 6.x are suitable. However with version 6.x, there will be some extra warning messages, ignore them.
+
+Install “gulp” and “harp” globally: “npm install -g gulp harp”
+
+Clone “angular/angular” to an adjacent folder next to your angular.io translation working directory. Make sure that you have two folders next to each other on the same level. 
+
+Keep the “angular/angular” in sync, they will be required to generate API documents and Angular Cheat Sheet. 
+
+## Translate and preview
+
+In terminal or console, go to your working directory and install all dependencies: “npm install”
 Run “gulp serve-and-sync-devguide” to compile and preview. Your default browser will be opened to “localhost:3000”. When you make changes, browser will be refreshed automatically.
 
 ## Post compilation transform
