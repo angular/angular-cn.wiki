@@ -11,6 +11,7 @@ Keep the “angular/angular” in sync, they will be required to generate API do
 ## Translate and preview
 
 In terminal or console, go to your working directory and install all dependencies: “npm install”
+
 Run “gulp serve-and-sync-devguide” to compile and preview. Your default browser will be opened to “localhost:3000”. When you make changes, browser will be refreshed automatically.
 
 ## Post compilation transform
