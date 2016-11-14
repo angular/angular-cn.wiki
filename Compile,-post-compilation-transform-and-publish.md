@@ -1,5 +1,3 @@
-# Compile, post compilation transform and publish
-
 ## Prepare Environment
 
 1. Install NodeJS, both version 5.x or 6.x are suitable. However with version 6.x, there will be some extra warning messages, ignore them.
