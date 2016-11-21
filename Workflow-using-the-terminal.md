@@ -13,14 +13,14 @@ All other conventions and pro tips provided above still apply. Please read all t
 1. Fetching and rebasing updates from “angular.io”
 ```
 $ git fetch angular.io
-$ git rebase angular.io/master
+$ git merge angular.io/master
 ```
 
 1. [ProTip] You can add this two commands to your .gitconfig file and create a git alias:
 ```
 $ nano ~/.gitconfig
 [alias]
-  angular-cn = !"git fetch angular.io && git rebase angular.io/master"
+  angular-cn = !"git fetch angular.io && git merge angular.io/master"
 ```
 
 1. And then, in your terminal you can use this new alias:
